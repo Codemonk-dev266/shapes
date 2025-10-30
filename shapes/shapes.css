@@ -1,0 +1,48 @@
+body{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: antiquewhite;
+    height: 100vh;
+    gap: 40px;
+    gap: 10px;
+}
+
+/* Circle */
+#circle{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: url(./image/mount.jpg);
+    margin: 20px;
+}
+
+/* square */
+
+#square{
+    width: 150px;
+    height: 150px;
+    background: orange;
+    margin: 20px;
+}
+
+#rectangle{
+    width: 300px;
+    height: 150px;
+    background: maroon;
+    margin: 20px;
+}
+
+#triangle{
+    width: 0;
+    height: 0;
+    position: relative;
+    overflow: hidden;
+    border-left: 75px solid transparent;
+    border-right: 75px solid transparent;
+    border-bottom: 150px solid transparent;
+    background: navy;
+    margin: 20px;
+    overflow: hidden;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
